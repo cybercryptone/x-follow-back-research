@@ -1,0 +1,6 @@
+method,follow_back_rate_pct,sample_size,notes
+Engagement-targeted AI,4.1,1203,Follows accounts who recently engaged with niche content
+AI keyword-targeted (GeniusX),3.3,2841,Targets accounts actively posting about specific topic
+Competitor audience clone (CloneX),2.8,1047,Targets engaged followers of named competitor accounts
+Hashtag-based targeting,1.4,623,Follows accounts using a given hashtag
+Mass / untargeted follow,0.6,413,Random or broad follow lists

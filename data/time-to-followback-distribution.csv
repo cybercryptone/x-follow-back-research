@@ -1,0 +1,6 @@
+time_window,cumulative_pct,notes
+Within 1 hour,31.4,Immediate notification response
+Within 6 hours,67.2,Same-day active users
+Within 24 hours,89.5,Next-day catch-up
+Within 72 hours,96.2,Weekend / low-activity users
+After 72 hours,3.8,Infrequent users or delayed notification

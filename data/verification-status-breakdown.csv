@@ -1,0 +1,4 @@
+target_account_type,follow_back_rate_pct,sample_size,notes
+X Premium (blue tick),4.2,2814,Active paying users show highest reciprocation
+Unverified,2.1,2891,Standard accounts
+Legacy verified (pre-2023),1.8,422,Larger accounts less likely to follow back
